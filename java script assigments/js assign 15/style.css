@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(5, 5, 36);
+    color: white;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+
+.main-box{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.box {
+    background-color: rgb(5, 5, 74);
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.part1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0px 30px 0px;
+}
+
+.part2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0px 30px 0px;
+}
+
+.part3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0px 30px 0px;
+}
+.user-name{
+    width: 350px;
+    height: 40px;
+    border-radius: 5px;
+}
+.pass{
+    width: 350px;
+    height: 40px;
+    border-radius: 5px;
+}
+.submit{
+    width: 360px;
+    height: 40px;
+font-size: 24px;
+    border-radius: 5px;
+}
